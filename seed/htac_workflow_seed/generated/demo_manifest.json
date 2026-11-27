@@ -1,0 +1,183 @@
+{
+  "as_of_utc": "2026-11-13 13:03:10.104298",
+  "active_visits": [],
+  "staff_accounts": [
+    {
+      "id": 23,
+      "username": "admin",
+      "role": "ADMIN"
+    },
+    {
+      "id": 24,
+      "username": "staff002",
+      "role": "RECEPTIONIST"
+    },
+    {
+      "id": 25,
+      "username": "staff001",
+      "role": "RECEPTIONIST"
+    },
+    {
+      "id": 27,
+      "username": "qt.nguyen.trung.kien",
+      "role": "ADMIN"
+    },
+    {
+      "id": 28,
+      "username": "qt.tran.ngoc.mai",
+      "role": "ADMIN"
+    },
+    {
+      "id": 29,
+      "username": "td.nguyen.thu.ha",
+      "role": "RECEPTIONIST"
+    },
+    {
+      "id": 30,
+      "username": "td.tran.thanh.huyen",
+      "role": "RECEPTIONIST"
+    },
+    {
+      "id": 31,
+      "username": "td.le.ngoc.lan",
+      "role": "RECEPTIONIST"
+    },
+    {
+      "id": 32,
+      "username": "td.pham.minh.duc",
+      "role": "RECEPTIONIST"
+    },
+    {
+      "id": 33,
+      "username": "td.hoang.phuong.thao",
+      "role": "RECEPTIONIST"
+    },
+    {
+      "id": 34,
+      "username": "td.vu.thu.trang",
+      "role": "RECEPTIONIST"
+    },
+    {
+      "id": 35,
+      "username": "td.bui.khanh.linh",
+      "role": "RECEPTIONIST"
+    },
+    {
+      "id": 36,
+      "username": "td.do.quang.huy",
+      "role": "RECEPTIONIST"
+    },
+    {
+      "id": 37,
+      "username": "ds.nguyen.thi.hanh",
+      "role": "PHARMACIST"
+    },
+    {
+      "id": 38,
+      "username": "ds.tran.duc.thanh",
+      "role": "PHARMACIST"
+    },
+    {
+      "id": 39,
+      "username": "ds.le.thu.huong",
+      "role": "PHARMACIST"
+    },
+    {
+      "id": 40,
+      "username": "ds.pham.ngoc.anh",
+      "role": "PHARMACIST"
+    },
+    {
+      "id": 41,
+      "username": "ds.hoang.van.nam",
+      "role": "PHARMACIST"
+    },
+    {
+      "id": 42,
+      "username": "ds.dang.thanh.tam",
+      "role": "PHARMACIST"
+    }
+  ],
+  "patient_accounts": [
+    {
+      "patient_id": 10,
+      "username": "patient_1"
+    },
+    {
+      "patient_id": 12,
+      "username": "bn.hoang.trong.khanh.1975"
+    },
+    {
+      "patient_id": 13,
+      "username": "bn.tran.hong.van.1979"
+    },
+    {
+      "patient_id": 16,
+      "username": "bn.tran.khanh.hoa.1995"
+    },
+    {
+      "patient_id": 18,
+      "username": "bn.nguyen.minh.phuc.1983"
+    },
+    {
+      "patient_id": 20,
+      "username": "bn.doan.thi.ngoc.1988"
+    },
+    {
+      "patient_id": 21,
+      "username": "bn.hoang.phuong.linh.1983"
+    },
+    {
+      "patient_id": 22,
+      "username": "bn.nguyen.kim.loan.1966"
+    },
+    {
+      "patient_id": 23,
+      "username": "bn.pham.minh.ha.1992"
+    },
+    {
+      "patient_id": 24,
+      "username": "bn.nguyen.bao.ngoc.2005"
+    }
+  ],
+  "draft_requests": [
+    343
+  ],
+  "pending_requests": [
+    344
+  ],
+  "sample_issued_prescriptions": [
+    22900,
+    22901,
+    22902,
+    22903,
+    22904,
+    22905,
+    22906,
+    22907,
+    22908,
+    22909,
+    22910,
+    22911,
+    22912,
+    22913,
+    22914
+  ],
+  "sample_stock_documents": [
+    22242,
+    22243,
+    22244,
+    22245,
+    22246,
+    22247,
+    22248,
+    22249,
+    22250,
+    22251,
+    22252,
+    22253,
+    22254,
+    22255,
+    22256
+  ]
+}

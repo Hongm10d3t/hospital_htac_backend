@@ -1,0 +1,2444 @@
+[
+  {
+    "batch_id": 1,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "17.000"
+  },
+  {
+    "batch_id": 2,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 3,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 4,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "1520.000"
+  },
+  {
+    "batch_id": 4,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "9.000"
+  },
+  {
+    "batch_id": 4,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "132.000"
+  },
+  {
+    "batch_id": 5,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "8.000"
+  },
+  {
+    "batch_id": 8,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 9,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "850.000"
+  },
+  {
+    "batch_id": 9,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1700.000"
+  },
+  {
+    "batch_id": 10,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 11,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "328.000"
+  },
+  {
+    "batch_id": 11,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 11,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "891.000"
+  },
+  {
+    "batch_id": 12,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "404.000"
+  },
+  {
+    "batch_id": 12,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "4.000"
+  },
+  {
+    "batch_id": 12,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "797.000"
+  },
+  {
+    "batch_id": 13,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 15,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 18,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "90.000"
+  },
+  {
+    "batch_id": 18,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "210.000"
+  },
+  {
+    "batch_id": 19,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "300.000"
+  },
+  {
+    "batch_id": 19,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "600.000"
+  },
+  {
+    "batch_id": 20,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "300.000"
+  },
+  {
+    "batch_id": 20,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "600.000"
+  },
+  {
+    "batch_id": 22,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 23,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 27,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "420.000"
+  },
+  {
+    "batch_id": 27,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "840.000"
+  },
+  {
+    "batch_id": 30,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "36.000"
+  },
+  {
+    "batch_id": 30,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "70.000"
+  },
+  {
+    "batch_id": 34,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "280.000"
+  },
+  {
+    "batch_id": 34,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "560.000"
+  },
+  {
+    "batch_id": 35,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 37,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 38,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "25.000"
+  },
+  {
+    "batch_id": 38,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "7.000"
+  },
+  {
+    "batch_id": 38,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "95.000"
+  },
+  {
+    "batch_id": 40,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "320.000"
+  },
+  {
+    "batch_id": 40,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "640.000"
+  },
+  {
+    "batch_id": 42,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 42,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 44,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 47,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "260.000"
+  },
+  {
+    "batch_id": 47,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "520.000"
+  },
+  {
+    "batch_id": 48,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 48,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 49,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 50,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "140.000"
+  },
+  {
+    "batch_id": 50,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "280.000"
+  },
+  {
+    "batch_id": 52,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "480.000"
+  },
+  {
+    "batch_id": 52,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "960.000"
+  },
+  {
+    "batch_id": 54,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "160.000"
+  },
+  {
+    "batch_id": 54,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "320.000"
+  },
+  {
+    "batch_id": 58,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 58,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "719.000"
+  },
+  {
+    "batch_id": 60,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "900.000"
+  },
+  {
+    "batch_id": 60,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1800.000"
+  },
+  {
+    "batch_id": 64,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "280.000"
+  },
+  {
+    "batch_id": 64,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "560.000"
+  },
+  {
+    "batch_id": 69,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "750.000"
+  },
+  {
+    "batch_id": 69,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1500.000"
+  },
+  {
+    "batch_id": 70,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "560.000"
+  },
+  {
+    "batch_id": 70,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1120.000"
+  },
+  {
+    "batch_id": 74,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 74,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "480.000"
+  },
+  {
+    "batch_id": 76,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 83,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 83,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "720.000"
+  },
+  {
+    "batch_id": 84,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "480.000"
+  },
+  {
+    "batch_id": 84,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "960.000"
+  },
+  {
+    "batch_id": 86,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "280.000"
+  },
+  {
+    "batch_id": 86,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "620.000"
+  },
+  {
+    "batch_id": 89,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "280.000"
+  },
+  {
+    "batch_id": 89,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "560.000"
+  },
+  {
+    "batch_id": 92,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "210.000"
+  },
+  {
+    "batch_id": 92,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "420.000"
+  },
+  {
+    "batch_id": 95,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 96,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "450.000"
+  },
+  {
+    "batch_id": 96,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "900.000"
+  },
+  {
+    "batch_id": 100,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 100,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 102,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 102,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 104,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 107,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "150.000"
+  },
+  {
+    "batch_id": 107,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "300.000"
+  },
+  {
+    "batch_id": 108,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "120.000"
+  },
+  {
+    "batch_id": 108,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 114,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "160.000"
+  },
+  {
+    "batch_id": 114,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "320.000"
+  },
+  {
+    "batch_id": 116,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "200.000"
+  },
+  {
+    "batch_id": 116,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "400.000"
+  },
+  {
+    "batch_id": 121,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "300.000"
+  },
+  {
+    "batch_id": 121,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "600.000"
+  },
+  {
+    "batch_id": 123,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "220.000"
+  },
+  {
+    "batch_id": 123,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "440.000"
+  },
+  {
+    "batch_id": 124,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 126,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 126,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 129,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "140.000"
+  },
+  {
+    "batch_id": 129,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "280.000"
+  },
+  {
+    "batch_id": 130,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "150.000"
+  },
+  {
+    "batch_id": 130,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "300.000"
+  },
+  {
+    "batch_id": 131,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 134,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "200.000"
+  },
+  {
+    "batch_id": 134,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "400.000"
+  },
+  {
+    "batch_id": 135,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "200.000"
+  },
+  {
+    "batch_id": 135,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "400.000"
+  },
+  {
+    "batch_id": 136,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "160.000"
+  },
+  {
+    "batch_id": 136,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "319.000"
+  },
+  {
+    "batch_id": 137,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "70.000"
+  },
+  {
+    "batch_id": 137,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "230.000"
+  },
+  {
+    "batch_id": 138,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "110.000"
+  },
+  {
+    "batch_id": 138,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "290.000"
+  },
+  {
+    "batch_id": 139,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "110.000"
+  },
+  {
+    "batch_id": 139,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "220.000"
+  },
+  {
+    "batch_id": 140,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "160.000"
+  },
+  {
+    "batch_id": 140,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "320.000"
+  },
+  {
+    "batch_id": 141,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "8.000"
+  },
+  {
+    "batch_id": 143,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "602.000"
+  },
+  {
+    "batch_id": 143,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1428.000"
+  },
+  {
+    "batch_id": 144,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "560.000"
+  },
+  {
+    "batch_id": 144,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1276.000"
+  },
+  {
+    "batch_id": 145,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "2.000"
+  },
+  {
+    "batch_id": 147,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 147,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "720.000"
+  },
+  {
+    "batch_id": 150,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 151,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "372.000"
+  },
+  {
+    "batch_id": 151,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "483.000"
+  },
+  {
+    "batch_id": 152,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 153,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 154,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 155,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 155,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 156,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 159,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "160.000"
+  },
+  {
+    "batch_id": 159,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "340.000"
+  },
+  {
+    "batch_id": 160,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "160.000"
+  },
+  {
+    "batch_id": 160,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "320.000"
+  },
+  {
+    "batch_id": 161,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "260.000"
+  },
+  {
+    "batch_id": 161,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "520.000"
+  },
+  {
+    "batch_id": 163,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 163,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 166,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "260.000"
+  },
+  {
+    "batch_id": 166,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "520.000"
+  },
+  {
+    "batch_id": 167,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 170,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "160.000"
+  },
+  {
+    "batch_id": 170,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "320.000"
+  },
+  {
+    "batch_id": 172,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "220.000"
+  },
+  {
+    "batch_id": 172,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "439.000"
+  },
+  {
+    "batch_id": 176,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "320.000"
+  },
+  {
+    "batch_id": 176,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "640.000"
+  },
+  {
+    "batch_id": 178,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "130.000"
+  },
+  {
+    "batch_id": 178,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "260.000"
+  },
+  {
+    "batch_id": 182,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "8.000"
+  },
+  {
+    "batch_id": 184,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "109.000"
+  },
+  {
+    "batch_id": 185,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "159.000"
+  },
+  {
+    "batch_id": 185,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "92.000"
+  },
+  {
+    "batch_id": 188,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "120.000"
+  },
+  {
+    "batch_id": 188,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 189,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 189,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 190,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "300.000"
+  },
+  {
+    "batch_id": 190,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "600.000"
+  },
+  {
+    "batch_id": 191,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 193,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 193,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 194,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 198,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "930.000"
+  },
+  {
+    "batch_id": 198,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "16.000"
+  },
+  {
+    "batch_id": 198,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "3015.000"
+  },
+  {
+    "batch_id": 200,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 202,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 205,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "450.000"
+  },
+  {
+    "batch_id": 205,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "900.000"
+  },
+  {
+    "batch_id": 207,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "7.000"
+  },
+  {
+    "batch_id": 209,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "614.000"
+  },
+  {
+    "batch_id": 209,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "7.000"
+  },
+  {
+    "batch_id": 209,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "3326.000"
+  },
+  {
+    "batch_id": 210,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "750.000"
+  },
+  {
+    "batch_id": 210,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "885.000"
+  },
+  {
+    "batch_id": 211,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 214,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 215,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "450.000"
+  },
+  {
+    "batch_id": 215,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 215,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "185.000"
+  },
+  {
+    "batch_id": 216,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "300.000"
+  },
+  {
+    "batch_id": 216,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "600.000"
+  },
+  {
+    "batch_id": 218,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "2.000"
+  },
+  {
+    "batch_id": 220,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "7.000"
+  },
+  {
+    "batch_id": 221,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "558.000"
+  },
+  {
+    "batch_id": 221,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "2782.000"
+  },
+  {
+    "batch_id": 224,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "280.000"
+  },
+  {
+    "batch_id": 224,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "560.000"
+  },
+  {
+    "batch_id": 225,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "500.000"
+  },
+  {
+    "batch_id": 225,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1000.000"
+  },
+  {
+    "batch_id": 228,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 229,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "420.000"
+  },
+  {
+    "batch_id": 229,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "840.000"
+  },
+  {
+    "batch_id": 233,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 233,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "480.000"
+  },
+  {
+    "batch_id": 234,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "650.000"
+  },
+  {
+    "batch_id": 234,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1350.000"
+  },
+  {
+    "batch_id": 235,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "650.000"
+  },
+  {
+    "batch_id": 235,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "1300.000"
+  },
+  {
+    "batch_id": 241,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "420.000"
+  },
+  {
+    "batch_id": 241,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "840.000"
+  },
+  {
+    "batch_id": 243,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 246,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 246,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "720.000"
+  },
+  {
+    "batch_id": 249,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "300.000"
+  },
+  {
+    "batch_id": 249,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "600.000"
+  },
+  {
+    "batch_id": 251,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "450.000"
+  },
+  {
+    "batch_id": 251,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "900.000"
+  },
+  {
+    "batch_id": 252,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 255,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 255,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "480.000"
+  },
+  {
+    "batch_id": 259,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 259,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "720.000"
+  },
+  {
+    "batch_id": 260,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 263,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "900.000"
+  },
+  {
+    "batch_id": 263,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1800.000"
+  },
+  {
+    "batch_id": 265,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "900.000"
+  },
+  {
+    "batch_id": 265,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "1800.000"
+  },
+  {
+    "batch_id": 269,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 270,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "650.000"
+  },
+  {
+    "batch_id": 270,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1300.000"
+  },
+  {
+    "batch_id": 272,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "2.000"
+  },
+  {
+    "batch_id": 274,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "1004.000"
+  },
+  {
+    "batch_id": 274,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "8.000"
+  },
+  {
+    "batch_id": 274,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1851.000"
+  },
+  {
+    "batch_id": 280,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "550.000"
+  },
+  {
+    "batch_id": 280,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1100.000"
+  },
+  {
+    "batch_id": 282,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "310.000"
+  },
+  {
+    "batch_id": 282,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "5.000"
+  },
+  {
+    "batch_id": 282,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1440.000"
+  },
+  {
+    "batch_id": 285,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "260.000"
+  },
+  {
+    "batch_id": 285,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "520.000"
+  },
+  {
+    "batch_id": 287,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 290,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 290,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 292,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 292,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "720.000"
+  },
+  {
+    "batch_id": 296,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 296,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "481.000"
+  },
+  {
+    "batch_id": 301,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "1400.000"
+  },
+  {
+    "batch_id": 301,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 301,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1615.000"
+  },
+  {
+    "batch_id": 302,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 303,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "590.000"
+  },
+  {
+    "batch_id": 303,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "550.000"
+  },
+  {
+    "batch_id": 304,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 305,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 306,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "390.000"
+  },
+  {
+    "batch_id": 306,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1035.000"
+  },
+  {
+    "batch_id": 308,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 309,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "650.000"
+  },
+  {
+    "batch_id": 309,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1300.000"
+  },
+  {
+    "batch_id": 311,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 314,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "420.000"
+  },
+  {
+    "batch_id": 314,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "840.000"
+  },
+  {
+    "batch_id": 316,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "300.000"
+  },
+  {
+    "batch_id": 316,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "600.000"
+  },
+  {
+    "batch_id": 317,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 318,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 318,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "150.000"
+  },
+  {
+    "batch_id": 319,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "270.000"
+  },
+  {
+    "batch_id": 319,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "300.000"
+  },
+  {
+    "batch_id": 322,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 322,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "480.000"
+  },
+  {
+    "batch_id": 326,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "210.000"
+  },
+  {
+    "batch_id": 326,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "420.000"
+  },
+  {
+    "batch_id": 328,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 328,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "6.000"
+  },
+  {
+    "batch_id": 328,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "10.000"
+  },
+  {
+    "batch_id": 329,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 329,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 329,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "450.000"
+  },
+  {
+    "batch_id": 331,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 332,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 333,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "518.000"
+  },
+  {
+    "batch_id": 333,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "2.000"
+  },
+  {
+    "batch_id": 333,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1226.000"
+  },
+  {
+    "batch_id": 334,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 335,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "392.000"
+  },
+  {
+    "batch_id": 335,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "2.000"
+  },
+  {
+    "batch_id": 335,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "515.000"
+  },
+  {
+    "batch_id": 336,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "2.000"
+  },
+  {
+    "batch_id": 338,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "350.000"
+  },
+  {
+    "batch_id": 338,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "700.000"
+  },
+  {
+    "batch_id": 339,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 342,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "280.000"
+  },
+  {
+    "batch_id": 342,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "561.000"
+  },
+  {
+    "batch_id": 343,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 344,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "28.000"
+  },
+  {
+    "batch_id": 344,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "56.000"
+  },
+  {
+    "batch_id": 345,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "32.000"
+  },
+  {
+    "batch_id": 345,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "64.000"
+  },
+  {
+    "batch_id": 346,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 346,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 349,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "150.000"
+  },
+  {
+    "batch_id": 349,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "300.000"
+  },
+  {
+    "batch_id": 350,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 350,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "480.000"
+  },
+  {
+    "batch_id": 356,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 357,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "500.000"
+  },
+  {
+    "batch_id": 357,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "1000.000"
+  },
+  {
+    "batch_id": 360,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "220.000"
+  },
+  {
+    "batch_id": 360,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "440.000"
+  },
+  {
+    "batch_id": 361,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "350.000"
+  },
+  {
+    "batch_id": 361,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "700.000"
+  },
+  {
+    "batch_id": 363,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 366,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 366,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 369,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "24.000"
+  },
+  {
+    "batch_id": 369,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "48.000"
+  },
+  {
+    "batch_id": 371,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "90.000"
+  },
+  {
+    "batch_id": 371,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 372,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "19.000"
+  },
+  {
+    "batch_id": 372,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "2.000"
+  },
+  {
+    "batch_id": 372,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "53.000"
+  },
+  {
+    "batch_id": 373,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "300.000"
+  },
+  {
+    "batch_id": 373,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "2.000"
+  },
+  {
+    "batch_id": 373,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "830.000"
+  },
+  {
+    "batch_id": 374,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "2.000"
+  },
+  {
+    "batch_id": 375,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 375,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "480.000"
+  },
+  {
+    "batch_id": 376,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 377,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 378,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 380,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "280.000"
+  },
+  {
+    "batch_id": 380,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "560.000"
+  },
+  {
+    "batch_id": 383,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 383,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 385,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "160.000"
+  },
+  {
+    "batch_id": 385,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "320.000"
+  },
+  {
+    "batch_id": 387,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "210.000"
+  },
+  {
+    "batch_id": 387,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "420.000"
+  },
+  {
+    "batch_id": 389,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "150.000"
+  },
+  {
+    "batch_id": 389,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "300.000"
+  },
+  {
+    "batch_id": 390,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 391,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "120.000"
+  },
+  {
+    "batch_id": 391,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 395,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "300.000"
+  },
+  {
+    "batch_id": 395,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "600.000"
+  },
+  {
+    "batch_id": 397,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "638.000"
+  },
+  {
+    "batch_id": 397,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "2926.000"
+  },
+  {
+    "batch_id": 399,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "10.000"
+  },
+  {
+    "batch_id": 400,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "450.000"
+  },
+  {
+    "batch_id": 400,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "900.000"
+  },
+  {
+    "batch_id": 404,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 404,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 405,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 408,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "350.000"
+  },
+  {
+    "batch_id": 408,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "700.000"
+  },
+  {
+    "batch_id": 409,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 409,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "480.000"
+  },
+  {
+    "batch_id": 410,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 412,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "200.000"
+  },
+  {
+    "batch_id": 412,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "400.000"
+  },
+  {
+    "batch_id": 413,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 417,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "280.000"
+  },
+  {
+    "batch_id": 417,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "560.000"
+  },
+  {
+    "batch_id": 419,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 419,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "360.000"
+  },
+  {
+    "batch_id": 420,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "180.000"
+  },
+  {
+    "batch_id": 420,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "359.000"
+  },
+  {
+    "batch_id": 423,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "120.000"
+  },
+  {
+    "batch_id": 423,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 425,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 426,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "60.000"
+  },
+  {
+    "batch_id": 426,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "240.000"
+  },
+  {
+    "batch_id": 427,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "43.000"
+  },
+  {
+    "batch_id": 427,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 427,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "9.000"
+  },
+  {
+    "batch_id": 430,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "40.000"
+  },
+  {
+    "batch_id": 430,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "80.000"
+  },
+  {
+    "batch_id": 432,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "22.000"
+  },
+  {
+    "batch_id": 432,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "1.000"
+  },
+  {
+    "batch_id": 432,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "54.000"
+  },
+  {
+    "batch_id": 435,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "28.000"
+  },
+  {
+    "batch_id": 435,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "56.000"
+  },
+  {
+    "batch_id": 437,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "24.000"
+  },
+  {
+    "batch_id": 437,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "48.000"
+  },
+  {
+    "batch_id": 438,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "18.000"
+  },
+  {
+    "batch_id": 438,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "7.000"
+  },
+  {
+    "batch_id": 439,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "2.000"
+  },
+  {
+    "batch_id": 441,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "25.000"
+  },
+  {
+    "batch_id": 441,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "50.000"
+  },
+  {
+    "batch_id": 443,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "20.000"
+  },
+  {
+    "batch_id": 443,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "40.000"
+  },
+  {
+    "batch_id": 444,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "40.000"
+  },
+  {
+    "batch_id": 444,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "80.000"
+  },
+  {
+    "batch_id": 445,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "30.000"
+  },
+  {
+    "batch_id": 445,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "60.000"
+  },
+  {
+    "batch_id": 446,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "24.000"
+  },
+  {
+    "batch_id": 446,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "48.000"
+  },
+  {
+    "batch_id": 447,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "80.000"
+  },
+  {
+    "batch_id": 447,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "160.000"
+  },
+  {
+    "batch_id": 448,
+    "location": "MAIN",
+    "bucket": "QUARANTINE",
+    "quantity": "3.000"
+  },
+  {
+    "batch_id": 449,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "28.000"
+  },
+  {
+    "batch_id": 449,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "6.000"
+  },
+  {
+    "batch_id": 449,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "55.000"
+  },
+  {
+    "batch_id": 450,
+    "location": "COUNTER",
+    "bucket": "AVAILABLE",
+    "quantity": "16.000"
+  },
+  {
+    "batch_id": 450,
+    "location": "COUNTER",
+    "bucket": "QUARANTINE",
+    "quantity": "4.000"
+  },
+  {
+    "batch_id": 450,
+    "location": "MAIN",
+    "bucket": "AVAILABLE",
+    "quantity": "98.000"
+  }
+]

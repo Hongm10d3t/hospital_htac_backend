@@ -1,0 +1,706 @@
+{
+  "NOI_TONG_QUAT": [
+    {
+      "code": "I10",
+      "diagnosis": "Tăng huyết áp nguyên phát",
+      "reasons": [
+        "Tái khám tăng huyết áp",
+        "Kiểm tra huyết áp và thuốc đang sử dụng"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "AMLO5V",
+            "LOS50V",
+            "TELMI40V"
+          ],
+          "quantities": [
+            30
+          ],
+          "probability": 1
+        },
+        {
+          "codes": [
+            "ATOR10V"
+          ],
+          "quantities": [
+            30
+          ],
+          "probability": 0.35
+        }
+      ],
+      "min_age": 35,
+      "max_age": 100,
+      "sex": null,
+      "chronic": true,
+      "followup_days": 28,
+      "rx_probability": 0.9
+    },
+    {
+      "code": "K21.9",
+      "diagnosis": "Trào ngược dạ dày - thực quản",
+      "reasons": [
+        "Ợ nóng và khó chịu vùng thượng vị",
+        "Tái khám triệu chứng trào ngược"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "OME20N",
+            "ESO20V",
+            "PANTO40V"
+          ],
+          "quantities": [
+            14,
+            28
+          ],
+          "probability": 1
+        }
+      ],
+      "min_age": 16,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 14,
+      "rx_probability": 0.9
+    },
+    {
+      "code": "Z00.0",
+      "diagnosis": "Khám sức khỏe tổng quát",
+      "reasons": [
+        "Kiểm tra sức khỏe định kỳ",
+        "Khám tổng quát theo nhu cầu"
+      ],
+      "medicines": [],
+      "min_age": 16,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 14,
+      "rx_probability": 0
+    }
+  ],
+  "NHI": [
+    {
+      "code": "R50.9",
+      "diagnosis": "Sốt chưa rõ nguyên nhân, theo dõi ngoại trú",
+      "reasons": [
+        "Trẻ sốt và mệt",
+        "Kiểm tra lại tình trạng sốt"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "PARA150G",
+            "PARA250G"
+          ],
+          "quantities": [
+            6,
+            8,
+            10
+          ],
+          "probability": 1
+        }
+      ],
+      "min_age": 2,
+      "max_age": 15,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 3,
+      "rx_probability": 0.9
+    },
+    {
+      "code": "Z00.1",
+      "diagnosis": "Kiểm tra sức khỏe trẻ em",
+      "reasons": [
+        "Theo dõi tăng trưởng của trẻ",
+        "Khám sức khỏe và tư vấn chăm sóc trẻ"
+      ],
+      "medicines": [],
+      "min_age": 0,
+      "max_age": 15,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 14,
+      "rx_probability": 0
+    },
+    {
+      "code": "K59.0",
+      "diagnosis": "Táo bón",
+      "reasons": [
+        "Trẻ khó đi ngoài",
+        "Tái khám tình trạng táo bón"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "LACTU10G15"
+          ],
+          "quantities": [
+            5,
+            7
+          ],
+          "probability": 1
+        }
+      ],
+      "min_age": 6,
+      "max_age": 15,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 7,
+      "rx_probability": 0.9
+    }
+  ],
+  "SAN_PHU": [
+    {
+      "code": "D50.9",
+      "diagnosis": "Thiếu máu do thiếu sắt",
+      "reasons": [
+        "Khám vì mệt và thiếu máu",
+        "Tái khám thiếu máu do thiếu sắt"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "FERFOL310035V"
+          ],
+          "quantities": [
+            30
+          ],
+          "probability": 1
+        }
+      ],
+      "min_age": 18,
+      "max_age": 65,
+      "sex": "FEMALE",
+      "chronic": false,
+      "followup_days": 28,
+      "rx_probability": 0.9
+    },
+    {
+      "code": "Z01.4",
+      "diagnosis": "Khám phụ khoa định kỳ",
+      "reasons": [
+        "Khám phụ khoa định kỳ",
+        "Tư vấn sức khỏe sinh sản"
+      ],
+      "medicines": [],
+      "min_age": 18,
+      "max_age": 65,
+      "sex": "FEMALE",
+      "chronic": false,
+      "followup_days": 14,
+      "rx_probability": 0
+    }
+  ],
+  "NGOAI_TONG_QUAT": [
+    {
+      "code": "Z48.0",
+      "diagnosis": "Theo dõi chăm sóc vết thương",
+      "reasons": [
+        "Tái khám vết thương phần mềm",
+        "Kiểm tra tình trạng hồi phục sau điều trị"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "PARA500V"
+          ],
+          "quantities": [
+            6,
+            10
+          ],
+          "probability": 0.7
+        }
+      ],
+      "min_age": 16,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 7,
+      "rx_probability": 0.9
+    },
+    {
+      "code": "R22.9",
+      "diagnosis": "Khối khu trú phần mềm cần theo dõi",
+      "reasons": [
+        "Khám khối dưới da",
+        "Tái khám tình trạng phần mềm"
+      ],
+      "medicines": [],
+      "min_age": 16,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 14,
+      "rx_probability": 0
+    }
+  ],
+  "NOI_TIM_MACH": [
+    {
+      "code": "I10",
+      "diagnosis": "Tăng huyết áp nguyên phát",
+      "reasons": [
+        "Tái khám bệnh tim mạch",
+        "Theo dõi huyết áp và các yếu tố nguy cơ"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "AMLO5V",
+            "LOS50V",
+            "VAL80V"
+          ],
+          "quantities": [
+            30
+          ],
+          "probability": 1
+        },
+        {
+          "codes": [
+            "ATOR10V",
+            "ROSU10V"
+          ],
+          "quantities": [
+            30
+          ],
+          "probability": 0.55
+        }
+      ],
+      "min_age": 35,
+      "max_age": 100,
+      "sex": null,
+      "chronic": true,
+      "followup_days": 28,
+      "rx_probability": 0.9
+    },
+    {
+      "code": "E78.5",
+      "diagnosis": "Rối loạn lipid máu",
+      "reasons": [
+        "Tái khám rối loạn lipid máu",
+        "Theo dõi kết quả điều trị lipid máu"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "ATOR10V",
+            "ROSU10V"
+          ],
+          "quantities": [
+            30
+          ],
+          "probability": 1
+        }
+      ],
+      "min_age": 35,
+      "max_age": 100,
+      "sex": null,
+      "chronic": true,
+      "followup_days": 42,
+      "rx_probability": 0.9
+    }
+  ],
+  "TAI_MUI_HONG": [
+    {
+      "code": "J30.4",
+      "diagnosis": "Viêm mũi dị ứng",
+      "reasons": [
+        "Nghẹt mũi và hắt hơi tái diễn",
+        "Tái khám viêm mũi dị ứng"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "CET10V",
+            "LORA10V"
+          ],
+          "quantities": [
+            10,
+            14
+          ],
+          "probability": 1
+        },
+        {
+          "codes": [
+            "MOME50X140"
+          ],
+          "quantities": [
+            1
+          ],
+          "probability": 0.45
+        }
+      ],
+      "min_age": 16,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 14,
+      "rx_probability": 0.9
+    },
+    {
+      "code": "J02.9",
+      "diagnosis": "Viêm họng cấp",
+      "reasons": [
+        "Đau họng và khó chịu khi nuốt",
+        "Khám triệu chứng vùng họng"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "PARA500V"
+          ],
+          "quantities": [
+            6,
+            10
+          ],
+          "probability": 0.7
+        }
+      ],
+      "min_age": 16,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 7,
+      "rx_probability": 0.9
+    }
+  ],
+  "MAT": [
+    {
+      "code": "H04.1",
+      "diagnosis": "Khô mắt",
+      "reasons": [
+        "Khô và cộm mắt",
+        "Tái khám tình trạng khô mắt"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "CMC05M15"
+          ],
+          "quantities": [
+            1,
+            2
+          ],
+          "probability": 1
+        }
+      ],
+      "min_age": 18,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 21,
+      "rx_probability": 0.9
+    },
+    {
+      "code": "H52.7",
+      "diagnosis": "Rối loạn khúc xạ",
+      "reasons": [
+        "Kiểm tra thị lực",
+        "Khám mắt định kỳ"
+      ],
+      "medicines": [],
+      "min_age": 6,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 14,
+      "rx_probability": 0
+    }
+  ],
+  "RANG_HAM_MAT": [
+    {
+      "code": "K05.1",
+      "diagnosis": "Viêm nướu",
+      "reasons": [
+        "Khám vì chảy máu nướu",
+        "Tái khám chăm sóc răng miệng"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "CHLOR02S250"
+          ],
+          "quantities": [
+            1
+          ],
+          "probability": 1
+        },
+        {
+          "codes": [
+            "PARA500V"
+          ],
+          "quantities": [
+            6
+          ],
+          "probability": 0.25
+        }
+      ],
+      "min_age": 16,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 14,
+      "rx_probability": 0.9
+    },
+    {
+      "code": "Z01.2",
+      "diagnosis": "Khám răng miệng",
+      "reasons": [
+        "Kiểm tra răng miệng định kỳ",
+        "Tư vấn chăm sóc răng miệng"
+      ],
+      "medicines": [],
+      "min_age": 6,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 14,
+      "rx_probability": 0
+    }
+  ],
+  "NOI_TIET": [
+    {
+      "code": "E11.9",
+      "diagnosis": "Đái tháo đường típ 2",
+      "reasons": [
+        "Tái khám đái tháo đường",
+        "Theo dõi đường huyết và điều trị"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "MET500V",
+            "MET850V",
+            "MET1000XR"
+          ],
+          "quantities": [
+            30,
+            60
+          ],
+          "probability": 1
+        },
+        {
+          "codes": [
+            "SITA100V",
+            "VILDA50V"
+          ],
+          "quantities": [
+            30
+          ],
+          "probability": 0.25
+        }
+      ],
+      "min_age": 35,
+      "max_age": 100,
+      "sex": null,
+      "chronic": true,
+      "followup_days": 28,
+      "rx_probability": 0.9
+    },
+    {
+      "code": "E03.9",
+      "diagnosis": "Suy giáp",
+      "reasons": [
+        "Tái khám chức năng tuyến giáp",
+        "Theo dõi điều trị suy giáp"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "LEVOTH25V",
+            "LEVOTH50V"
+          ],
+          "quantities": [
+            30
+          ],
+          "probability": 1
+        }
+      ],
+      "min_age": 18,
+      "max_age": 100,
+      "sex": null,
+      "chronic": true,
+      "followup_days": 42,
+      "rx_probability": 0.9
+    }
+  ],
+  "CO_XUONG_KHOP": [
+    {
+      "code": "M54.5",
+      "diagnosis": "Đau vùng thắt lưng",
+      "reasons": [
+        "Đau lưng khi vận động",
+        "Tái khám đau cơ xương khớp"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "PARA500V"
+          ],
+          "quantities": [
+            10,
+            14
+          ],
+          "probability": 1
+        },
+        {
+          "codes": [
+            "DICLO1G20"
+          ],
+          "quantities": [
+            1
+          ],
+          "probability": 0.6
+        }
+      ],
+      "min_age": 25,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 14,
+      "rx_probability": 0.9
+    },
+    {
+      "code": "M17.9",
+      "diagnosis": "Thoái hóa khớp gối",
+      "reasons": [
+        "Đau khớp gối tái diễn",
+        "Kiểm tra vận động và tình trạng đau khớp"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "DICLO1G20"
+          ],
+          "quantities": [
+            1
+          ],
+          "probability": 1
+        },
+        {
+          "codes": [
+            "PARA500V"
+          ],
+          "quantities": [
+            10,
+            14
+          ],
+          "probability": 0.6
+        }
+      ],
+      "min_age": 45,
+      "max_age": 100,
+      "sex": null,
+      "chronic": true,
+      "followup_days": 28,
+      "rx_probability": 0.9
+    }
+  ],
+  "THAN_KINH": [
+    {
+      "code": "G44.2",
+      "diagnosis": "Đau đầu do căng thẳng",
+      "reasons": [
+        "Đau đầu tái diễn",
+        "Tái khám tình trạng đau đầu"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "PARA500V"
+          ],
+          "quantities": [
+            6,
+            10
+          ],
+          "probability": 1
+        }
+      ],
+      "min_age": 16,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 14,
+      "rx_probability": 0.9
+    },
+    {
+      "code": "R42",
+      "diagnosis": "Chóng mặt",
+      "reasons": [
+        "Chóng mặt khi thay đổi tư thế",
+        "Tái khám tình trạng chóng mặt"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "BETA16V"
+          ],
+          "quantities": [
+            20
+          ],
+          "probability": 1
+        }
+      ],
+      "min_age": 35,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 14,
+      "rx_probability": 0.9
+    }
+  ],
+  "DA_LIEU": [
+    {
+      "code": "B35.4",
+      "diagnosis": "Nấm da thân",
+      "reasons": [
+        "Tổn thương da ngứa",
+        "Tái khám tình trạng nấm da"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "CLOTRI1K15",
+            "TERBI1K10"
+          ],
+          "quantities": [
+            1
+          ],
+          "probability": 1
+        }
+      ],
+      "min_age": 16,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 14,
+      "rx_probability": 0.9
+    },
+    {
+      "code": "L20.9",
+      "diagnosis": "Viêm da cơ địa",
+      "reasons": [
+        "Tái khám viêm da",
+        "Da khô và ngứa tái diễn"
+      ],
+      "medicines": [
+        {
+          "codes": [
+            "HYDRO1K15"
+          ],
+          "quantities": [
+            1
+          ],
+          "probability": 1
+        }
+      ],
+      "min_age": 16,
+      "max_age": 100,
+      "sex": null,
+      "chronic": false,
+      "followup_days": 14,
+      "rx_probability": 0.9
+    }
+  ]
+}

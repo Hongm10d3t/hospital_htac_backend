@@ -1,0 +1,139 @@
+{
+  "status": "passed",
+  "cases": [
+    "default_180_day_plan_passes_independent_validation",
+    "injected_failure_rolls_back_all_nine_tables",
+    "changed_baseline_rejected_before_write",
+    "exact_insert_readback_and_all_nine_base_hashes_unchanged",
+    "apply_rerun_is_idempotent",
+    "csv_each_day_each_medicine_matches_independent_m08_sql",
+    "independent_sql_final_and_every_temporal_stock_balance",
+    "multi_lot_and_multi_delivery_cases_present",
+    "four_independent_business_rule_mutations_rejected",
+    "tampered_checksum_rejected",
+    "cli_inspect",
+    "cli_plan",
+    "cli_verify",
+    "cli_export",
+    "cli_apply",
+    "cli_readonly_and_idempotent_modes_preserve_database",
+    "all_existing_base_and_operational_rows_preserved_on_append",
+    "observed_historical_dispensing_not_erased_by_current_blocked_status"
+  ],
+  "mysql_version": "8.4.0",
+  "base_counts": {
+    "hospital_config": 1,
+    "specialty": 12,
+    "clinic_room": 24,
+    "medicine": 150,
+    "supplier": 12,
+    "user_account": 3079,
+    "doctor_profile": 62,
+    "patient": 10000,
+    "medicine_batch": 450
+  },
+  "plan_seconds": 12.098,
+  "rows": {
+    "clinic_slot": 8016,
+    "appointment": 8490,
+    "medical_visit": 37752,
+    "prescription": 22718,
+    "prescription_item": 26328,
+    "purchase_request": 345,
+    "purchase_request_item": 345,
+    "stock_document": 22080,
+    "stock_document_item": 24586
+  },
+  "apply_seconds": 21.179,
+  "check_evaluations": 4390721,
+  "stock_types": {
+    "OPENING": 11,
+    "TRANSFER": 3276,
+    "RECEIPT": 352,
+    "DISPENSE": 18228,
+    "PATIENT_RETURN": 193,
+    "ADJUSTMENT": 10,
+    "SUPPLIER_RETURN": 5,
+    "DISPOSAL": 5
+  },
+  "minimum_temporal_balance": "0.000",
+  "multi_lot_dispensing": 17,
+  "multi_delivery_requests": 17,
+  "statuses": {
+    "appointment": {
+      "COMPLETED": 7323,
+      "NOT_COMPLETED": 549,
+      "CONFIRMED": 521,
+      "PENDING": 97
+    },
+    "medical_visit": {
+      "COMPLETED": 37156,
+      "NOT_COMPLETED": 473,
+      "VOIDED": 75,
+      "IN_PROGRESS": 24,
+      "WAITING": 24
+    },
+    "prescription": {
+      "ISSUED": 22541,
+      "CANCELLED": 162,
+      "DRAFT": 15
+    },
+    "purchase_request": {
+      "APPROVED": 341,
+      "CANCELLED": 1,
+      "DRAFT": 1,
+      "PENDING": 1,
+      "REJECTED": 1
+    },
+    "stock_document": {
+      "CANCELLED": 1,
+      "POSTED": 22078,
+      "DRAFT": 1
+    }
+  },
+  "coverage": {
+    "positive_medicines": 31,
+    "initial_candidates": 28,
+    "observed_days_min": 44,
+    "observed_days_max": 180
+  },
+  "mutations": [
+    {
+      "case": "wrong_specialty",
+      "rejected": true
+    },
+    {
+      "case": "over_dispensing",
+      "rejected": true
+    },
+    {
+      "case": "wrong_business_day",
+      "rejected": true
+    },
+    {
+      "case": "wrong_receipt_supplier",
+      "rejected": true
+    }
+  ],
+  "append_rows": {
+    "clinic_slot": 48,
+    "appointment": 19,
+    "medical_visit": 48,
+    "prescription": 31,
+    "prescription_item": 37,
+    "purchase_request": 7,
+    "purchase_request_item": 7,
+    "stock_document": 249,
+    "stock_document_item": 249
+  },
+  "as_of_utc": "2026-11-13T03:00:00Z",
+  "history_days": 180,
+  "python_version": "3.12.14",
+  "pymysql_version": "1.2.4",
+  "api_smoke": "not_run",
+  "fixture_files": {
+    "htac_reference_data.sql": "000c62f893da905c1b8558d7b6b536cad16d57c8c9a380a395d0287d4c375638",
+    "htac_doctors_seed.sql": "3884fa591996aba34ede33bd746b46a84a4184c673a6a38527c4cbc026fc6290",
+    "htac_patients_staff_batches_seed.sql": "15720a8f2cc3cb96ca3aa7dd267150b2782b83cc75dfc79f1d0a72e7cee483b2"
+  }
+}

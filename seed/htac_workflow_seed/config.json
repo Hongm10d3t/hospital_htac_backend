@@ -1,0 +1,31 @@
+{
+  "database": {
+    "host": "127.0.0.1",
+    "port": 3306,
+    "database": "htac",
+    "user": "root",
+    "password_env": "HTAC_DB_PASSWORD"
+  },
+  "generation": {
+    "history_days": 180,
+    "future_days": 7,
+    "average_daily_visits": 260,
+    "random_seed": 20261113,
+    "working_weekdays": [
+      0,
+      1,
+      2,
+      3,
+      4,
+      5
+    ],
+    "day_multipliers": {
+      "2026-09-02": 0.35
+    }
+  },
+  "output_directory": "generated",
+  "api": {
+    "base_url": "http://localhost:8080",
+    "password_env": "HTAC_DEMO_PASSWORD"
+  }
+}
